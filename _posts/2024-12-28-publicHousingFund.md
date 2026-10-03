@@ -18,23 +18,32 @@ Government-provided housing can address supply shortages in controlled markets. 
 
 Singapore offers a more successful model, with the majority of citizens living in public housing allocated through rule-based criteria. While effective at preventing displacement, rule-based systems lack the flexibility and efficiency of market mechanisms. We propose a hybrid approach that combines market dynamics with protective measures. Importantly, this market-based approach does not preclude housing equality between economic classes. Such equality can still be achieved through redistributive tax systems or income-dependent housing subsidies.
 
-### A New Approach: The Mandatory Housing Fund
-We propose requiring renters to contribute a portion of their rent, a housing premium, to a dedicated housing fund. This fund would invest in residential properties for rental purposes, making renters partial owners of the rental market. This arrangement provides several benefits:
+### A New Approach: The Public Housing Fund
+We propose that when a citizen reaches a certain age, for example 18, the government buys a piece of rental property on that person's behalf. The government pays for the property with a loan, also taken out on the citizen's behalf. All of these properties together form a public housing fund, which keeps renting them out on the regular rental market.
 
-1. Renters gain exposure to real estate appreciation
-2. Contributions scale with rental costs, maintaining affordability
-3. Accumulated funds can later support home purchases
-4. The system maintains market efficiency while providing protection
+The loan is interest-only: the principal is never paid down, so the outstanding loan always equals the price the property was bought for. The citizen pays nothing. Each year the property produces net rental income and the loan costs interest. If the rental income is higher than the interest, the government receives the difference. If it is lower, the government pays the difference. The cash flows of the property and the loan are the government's concern, not the citizen's.
 
-#### Regional Flexibility
-Fund participants can specify their preferred investment regions. Someone committed to a particular city can concentrate their investment there, while those with uncertain future locations can opt for broader geographical distribution.
+What the citizen gets is a stake in the price of housing from the moment they reach the threshold age, without having to save for a down payment and without having to time the market. Renters are no longer automatically "short" on real estate.
 
-#### Purchase and Sale Mechanics
-When buying a home, individuals can access their housing fund balance. Upon selling, they must reinvest a portion equal to or greater than their initial withdrawal, maintaining long-term market participation.
+#### Buying a Home
+When a citizen wants to buy a home, the government puts one of the fund's properties on the market. The price is not the market price, but the average outstanding loan of the fund, which is the average price at which the fund bought its properties. Citizens who do not own a home yet get precedence when buying these properties. The buyer pays off the loan held on their behalf with the purchase, so after the sale they own a home outright, or with a regular mortgage, and their account with the fund is closed.
 
-#### Leveraging with Safeguards
-The system can incorporate leverage through government loans, similar to traditional mortgages. The housing premium and rental income would cover interest payments. To manage the risk of loans, leverage would be limited, with government backing to protect against potential losses.
+If house prices have risen since the fund bought its properties, the average outstanding loan is below the market price. The buyer then gets a home for less than its market value, and that discount is exactly the appreciation they would have captured had they owned a home all along. If house prices have fallen, the citizen can simply buy on the regular market instead. In that case the fund, and so the government, bears the loss.
+
+Using the average loan of the whole fund, instead of the price paid for one specific property, has two advantages. First, every buyer pays the same price, regardless of which property happens to be for sale. Second, it spreads risk between generations. Someone who turned 18 at the peak of a housing bubble is not stuck with a much worse deal than someone who turned 18 just before or after.
+
+#### Why Interest-Only
+Because the loan is interest-only, the amount owed never changes. This keeps the system simple: the fund's sale price follows directly from its outstanding loans, and the citizen's exposure is purely to the price of housing. Whether rents go up or down only affects the yearly cash flows, which the government absorbs.
+
+## The Advanced Version: A Housing Option at Birth
+The basic version protects citizens from the moment they reach the threshold age. However, house prices can rise a lot during someone's childhood, and a child can not do anything about that. To also protect against that, the government could buy a housing option when a citizen is born: the right to buy a home, when the citizen reaches the threshold age, for roughly the price of a home at the time of their birth.
+
+When the citizen reaches the threshold age, the option pays out the difference between the price of housing at that moment and the price at their birth. This payout lowers the loan the government takes out on their behalf, so their position in the fund effectively starts at the price level of their birth year. If prices have fallen, the option expires worthless and nothing changes. A forward contract could be used instead of an option. A forward is cheaper, since it does not require paying a premium, but it is symmetric, so citizens born before a price drop would also start with a larger loan.
+
+Why not simply buy a property at birth, using the basic version? Because then the government would have to own a property for every citizen from birth until they buy a home. The fund would grow to a large share of the entire housing stock, and the government would become the dominant landlord. A derivative gives the same price protection without the government physically owning any additional homes.
+
+The difficulty is that this requires a futures market for housing, and such a market is hard to create. Houses are all a bit different, so there is no standardized product to trade, as there is for oil or wheat. A contract would have to be based on a house price index, for example for a region, and an index never perfectly matches the homes a particular citizen will want to buy. There also have to be parties willing to take the other side. Natural candidates are those who are long on housing and want to reduce their risk, such as project developers, landlords, and older homeowners who plan to sell their home in the future. Attempts at house price futures exist, but they have so far traded little. A government that becomes a large and predictable buyer of such contracts might be exactly what is needed to make this market liquid.
 
 ## Conclusion
 
-The mandatory housing fund represents a novel approach to housing security that balances market efficiency with resident protection. By making renters partial owners of rental properties, it provides returns on their housing expenses while creating a path to homeownership. Through careful leverage management and regional flexibility, the system can adapt to individual needs while maintaining stability. This market-based solution offers a promising framework for addressing housing affordability without sacrificing economic efficiency.
+The public housing fund gives every citizen a stake in the housing market from a young age, without requiring them to save for a down payment or to time the market. Because the government absorbs the yearly cash flows and sells homes at the fund's average purchase price, citizens can buy a home at a price that does not depend on how much the housing market has risen while they were renting. The advanced version extends this protection back to birth, which depends on a working futures market for housing. Together, they offer a market-based way to make sure that rising house prices no longer push people out of their communities.
